@@ -1,5 +1,7 @@
 # Buuz-Tuvshoo
 
+**English** | [Монгол](README.mn.md)
+
 A Mongolian **phonetic Cyrillic** keyboard for Windows 10/11, inspired by the old [Buuz](https://code.google.com/archive/p/buuz/) IME.
 
 Buuz is a 2012 legacy IME. On current Windows its composition window often doesn't show, so you type blind until you press space. This project does the same job with a normal keyboard layout plus a small tray helper, so every letter shows as you type.
